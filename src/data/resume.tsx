@@ -174,7 +174,7 @@ export const DATA = {
       badges: [],
       location: "San Jose, CA",
       title: "Software Engineer Intern",
-      logoUrl: "/logos/sjsu.svg",
+      logoUrl: "/logos/sce.png",
       start: "Jun 2024",
       end: "May 2026",
       description: [
@@ -188,7 +188,7 @@ export const DATA = {
       badges: [],
       location: "San Jose, CA",
       title: "Computer Science Tutor",
-      logoUrl: "/logos/sjsu.svg",
+      logoUrl: "/logos/peer-connections.png",
       start: "Aug 2025",
       end: "May 2026",
       description: [
