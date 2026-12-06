@@ -104,6 +104,12 @@ export const DATA = {
         icon: Icons.linkedin,
         navbar: true,
       },
+      X: {
+        name: "X",
+        url: "https://x.com/ataymooo",
+        icon: Icons.x,
+        navbar: true,
+      },
       Email: {
         name: "Email",
         url: "mailto:ataymoya1@gmail.com",
