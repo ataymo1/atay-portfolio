@@ -39,7 +39,7 @@ type Skill = { name: string; icon?: ComponentType<SVGProps<SVGSVGElement>> };
 export const DATA = {
   name: "Atay Moya",
   initials: "AM",
-  url: "https://atay-portfolio.vercel.app", // TODO: replace with real domain
+  url: "https://atay-portfolio.vercel.app",
   location: "San Jose, CA",
   locationLink: "https://www.google.com/maps/place/San+Jose,+CA",
   description:
