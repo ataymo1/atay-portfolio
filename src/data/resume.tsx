@@ -45,7 +45,7 @@ export const DATA = {
   description:
     "CS student at SJSU and Software Engineer Intern at Booko (YC W26).",
   summary:
-    "I'm a Computer Science student at [San Jose State University](/#education) and a Software Engineer Intern at [Booko (YC W26)](https://www.bookoapp.com), where I build booking-platform integrations and data pipelines for dynamic pricing. Before that I was the founding engineer of [DroppingCalc](https://www.droppingcalc.com), a gaming utility platform that grew to 65,000+ users. On the side I build things I want to use myself, like a [Twitch multi-stream app](https://viewington.com) and a [live poker platform](https://buyin.tech) for my friends' home games.",
+    "I'm a Computer Science student at [San Jose State University](/#education) and a Software Engineer Intern at [Booko (YC W26)](https://www.bookoapp.com), where I build booking-platform integrations and data pipelines for dynamic pricing. Before that I co-founded [DroppingCalc](https://www.droppingcalc.com), a gaming utility platform that grew to 65,000+ users. On the side I build things I want to use myself, like a [Twitch multi-stream app](https://viewington.com) and a [live poker platform](https://buyin.tech) for my friends' home games.",
   avatarUrl: "/me.jpg",
   skills: [
     // Languages
